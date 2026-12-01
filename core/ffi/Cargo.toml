@@ -14,4 +14,4 @@ scribe-core = { path = "../scribe-core" }
 target-brass = { path = "../targets/brass" }
 target-fretted = { path = "../targets/fretted" }
 serde_json.workspace = true
-uniffi = { version = "0.32", default-features = false }
+uniffi = { version = "0.33", default-features = false }
